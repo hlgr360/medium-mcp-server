@@ -33,8 +33,8 @@ See [Pull Request Best Practices](./docs/best-practices/PULL_REQUESTS.md) for co
 ### Reporting Issues
 
 - **Bug Reports**: Use GitHub Issues with detailed reproduction steps, error logs, and environment details
-- **Feature Requests**: Describe the use case and expected behavior, assess fragility risks (see AGENTS.md)
-- **Questions**: Check existing issues and AGENTS.md first, then open a discussion
+- **Feature Requests**: Describe the use case and expected behavior, assess fragility risks (see Fragility Assessment below)
+- **Questions**: Check existing issues and README.md/CONTRIBUTING.md first, then open a discussion
 
 ### Development Setup
 
@@ -72,7 +72,7 @@ See [Pull Request Best Practices](./docs/best-practices/PULL_REQUESTS.md) for co
 
 - Check existing issues and PRs to avoid duplication
 - For major changes, open an issue first to discuss the approach
-- **Read AGENTS.md thoroughly** - contains essential project context and patterns
+- **Read README.md for project context** and **AGENTS.md for agent rules**
 - Review relevant best practices in `docs/best-practices/`
 - **AI Agents**: Always use EnterPlanMode for non-trivial changes before implementing
 
@@ -171,7 +171,7 @@ See [Pull Request Best Practices - Definition of Done](./docs/best-practices/PUL
 **Medium MCP Server additions**:
 
 ### Documentation (Project-Specific)
-- [ ] **AGENTS.md** updated if selectors, tools, or workflows changed
+- [ ] **AGENTS.md** updated if agent-specific rules changed
 - [ ] **README.md** updated if user-facing behavior changed
 - [ ] **ARCHITECTURE.md** updated if technical implementation changed
 - [ ] **CHANGELOG.md** entry added in `[Unreleased]` section
@@ -221,7 +221,7 @@ See [Pull Request Best Practices - PR Review Checklist](./docs/best-practices/PU
 - **Fixture Updates**: After selector fixes (`scripts/utils/capture-fixtures.ts`)
 - **Error Handling**: Better error messages with actionable context
 - **Test Coverage**: Add missing unit/integration tests
-- **Documentation**: Update AGENTS.md with new selectors/patterns
+- **Documentation**: Update README.md/CONTRIBUTING.md with new selectors or workflows
 
 **Medium Impact**:
 - **Performance**: Reduce browser launch overhead
@@ -241,7 +241,7 @@ See [Pull Request Best Practices - PR Review Checklist](./docs/best-practices/PU
 ## 💬 Getting Help
 
 **Stuck on Something?**
-- **Read AGENTS.md first** - contains debugging workflows and debug scripts
+- **Read README.md first** for debugging workflows and script references
 - Check `docs/best-practices/` for logging, testing, TypeScript, PR workflow
 - Look at existing code for patterns (e.g., similar tool implementations)
 - Run debug scripts in `scripts/debug/` to understand selector issues
@@ -296,7 +296,7 @@ npx ts-node scripts/test/test-session-flow.ts          # Test session management
 
 ### Key Documentation
 
-- **[AGENTS.md](./AGENTS.md)** - Developer guide, debugging workflows, selectors
+- **[AGENTS.md](./AGENTS.md)** - AI agent rules of engagement
 - **[README.md](./README.md)** - User-facing features and setup
 - **[ARCHITECTURE.md](./ARCHITECTURE.md)** - Technical implementation details
 - **[docs/best-practices/](./docs/best-practices/)** - Universal guidelines
@@ -311,7 +311,7 @@ Your contributions help make AI-powered content publishing more accessible to de
 
 **For AI Agents**:
 - Follow this guide strictly
-- Reference AGENTS.md for project context
+- Reference README.md/ARCHITECTURE.md for project context and AGENTS.md for agent rules
 - Read [Pull Request Best Practices](./docs/best-practices/PULL_REQUESTS.md) for workflow
 - Read [docs/best-practices/DOCUMENTATION.md](./docs/best-practices/DOCUMENTATION.md) for documentation structure
 - Use EnterPlanMode for planning
