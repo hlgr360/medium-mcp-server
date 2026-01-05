@@ -114,7 +114,7 @@ After restarting Claude Desktop, the Medium MCP Server should appear in the avai
 ## Additional Resources
 
 - [Main README](../README.md) - Installation and usage guide
-- [AGENTS.md](../AGENTS.md) - Comprehensive development guide
+- [AGENTS.md](../AGENTS.md) - AI agent rules of engagement
 - [CONTRIBUTING.md](../CONTRIBUTING.md) - Contribution guidelines
 - [Troubleshooting Section](../README.md#troubleshooting) - Common debugging steps
 

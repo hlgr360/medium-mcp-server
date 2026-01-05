@@ -171,20 +171,20 @@ cp docs/best-practices/LOGGING.md ../my-project/docs/
 
 These best practices are **standards**. For project-specific implementations, see:
 
-- [AGENTS.md](../../AGENTS.md) - How Medium MCP Server applies these best practices
+- [README.md](../../README.md) - Project overview and operational workflows
 - [ARCHITECTURE.md](../../ARCHITECTURE.md) - Architecture decisions based on best practices
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) - Contribution guidelines referencing best practices
 
 **Example**:
 - [TESTING.md](./TESTING.md) defines multi-layered testing strategy (standard)
-- [AGENTS.md](../../AGENTS.md#testing-strategy) shows how Medium MCP Server implements it (149 tests, 4 layers)
+- [CONTRIBUTING.md](../../CONTRIBUTING.md#testing-this-project) shows how Medium MCP Server implements it (149 tests, 4 layers)
 
 ---
 
 ## See Also
 
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) - How to contribute to this project
-- [AGENTS.md](../../AGENTS.md) - Complete project guide
+- [AGENTS.md](../../AGENTS.md) - AI agent rules of engagement
 - [ARCHITECTURE.md](../../ARCHITECTURE.md) - Technical architecture
 - [DOCUMENTATION.md](./DOCUMENTATION.md) - Documentation organization best practices
 

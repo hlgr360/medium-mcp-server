@@ -362,4 +362,4 @@ When Medium changes UI:
 5. Re-capture fixtures
 6. Run tests
 
-See main AGENTS.md for full debugging workflow.
+See README.md for the full debugging workflow.

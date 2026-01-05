@@ -20,7 +20,7 @@ Comprehensive documentation for Medium MCP Server.
 
 **Essential Reading**:
 - [CONTRIBUTING.md](../CONTRIBUTING.md) - Contribution guidelines, PR process
-- [AGENTS.md](../AGENTS.md) - Complete project guide (for AI agents and developers)
+- [AGENTS.md](../AGENTS.md) - AI agent rules of engagement
 - [ARCHITECTURE.md](../ARCHITECTURE.md) - Technical architecture, design decisions
 
 **Architecture Decision Records** (Why Decisions Were Made):
@@ -49,17 +49,16 @@ See [best-practices/README.md](./best-practices/README.md) for overview.
 
 ### Testing
 - [Testing Best Practices](./best-practices/TESTING.md) - Multi-layered testing strategy
-- [AGENTS.md](../AGENTS.md#testing-strategy) - Project-specific test organization
+- [CONTRIBUTING.md](../CONTRIBUTING.md#testing-this-project) - Project-specific test organization
 - [Test Fixtures](../tests/fixtures/README.md) - Fixture-based testing
 
 ### Debugging
-- [AGENTS.md](../AGENTS.md#debugging-workflow) - Complete debugging workflow
+- [README.md](../README.md#medium-ui-changes---debugging-selector-issues) - Complete debugging workflow
 - [Debug Scripts](../scripts/README.md#debug-scripts-when-medium-ui-changes) - Selector debugging tools
-- [Current Selectors](../AGENTS.md#current-selectors) - Selector reference
+- [Current Selectors](../README.md#selector-reference-v13) - Selector reference
 
 ### Architecture
 - [ARCHITECTURE.md](../ARCHITECTURE.md) - System design, component interactions
-- [AGENTS.md](../AGENTS.md#architecture) - Architecture overview
 - [ADRs](./adr/README.md) - Why architectural decisions were made
 
 ### Contributing
@@ -72,17 +71,18 @@ See [best-practices/README.md](./best-practices/README.md) for overview.
 
 ## For AI Agents
 
-**Primary documentation**: [AGENTS.md](../AGENTS.md)
+**Primary documentation**: [AGENTS.md](../AGENTS.md) (rules) + [README.md](../README.md) (context)
 
 **Documentation structure**: [best-practices/DOCUMENTATION.md](./best-practices/DOCUMENTATION.md) - Documentation organization best practices
 
 **Before making changes**:
-1. Read AGENTS.md thoroughly
-2. Review relevant best practices in `best-practices/`
-3. **Read ADRs** in `adr/` to understand why decisions were made
-4. Use EnterPlanMode for non-trivial changes
-5. Follow contribution guidelines in CONTRIBUTING.md
-6. **Create new ADRs** for significant architectural decisions
+1. Read AGENTS.md (agent rules)
+2. Read README.md for project context
+3. Review relevant best practices in `best-practices/`
+4. **Read ADRs** in `adr/` to understand why decisions were made
+5. Use EnterPlanMode for non-trivial changes
+6. Follow contribution guidelines in CONTRIBUTING.md
+7. **Create new ADRs** for significant architectural decisions
 
 ---
 
@@ -92,12 +92,12 @@ See [best-practices/README.md](./best-practices/README.md) for overview.
 
 | Change Type | Update These Docs |
 |-------------|-------------------|
-| New MCP tool | README.md, AGENTS.md, CHANGELOG.md |
-| Selector update | AGENTS.md (Current Selectors section) |
-| Architecture change | ARCHITECTURE.md, AGENTS.md |
+| New MCP tool | README.md, CHANGELOG.md |
+| Selector update | README.md |
+| Architecture change | ARCHITECTURE.md, README.md |
 | New best practice | docs/best-practices/, CONTRIBUTING.md |
 | Breaking change | CHANGELOG.md (with migration guide) |
 | Bug fix | CHANGELOG.md |
-| Debug script added | scripts/README.md, AGENTS.md |
+| Debug script added | scripts/README.md, README.md |
 
 See [CONTRIBUTING.md](../CONTRIBUTING.md#changelog-maintenance) for CHANGELOG update guidelines.

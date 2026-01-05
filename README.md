@@ -364,10 +364,44 @@ tail -100 ~/Library/Logs/Claude/mcp*.log | grep -i error
 - **Browser doesn't close after login** (Fixed in v1.2): Update to latest version - Medium changed their UI selectors
 - **Session file not created**: Ensure you complete the full login (see profile icon appear)
 - **Debug login detection**: Run `npx ts-node scripts/debug/debug-login.ts` to analyze current page selectors
-- **Current selectors (v1.2)**:
-  - User icon: `[data-testid="headerUserIcon"]`
-  - Write button: `[data-testid="headerWriteButton"]`
-  - Notifications: `[data-testid="headerNotificationButton"]`
+- **Selector reference**: See [Selector Reference (v1.3+)](#selector-reference-v13) for current fallback selectors
+
+### Selector Reference (v1.3+)
+
+**Login Indicators**:
+```typescript
+'[data-testid="headerUserIcon"]'
+'[data-testid="headerWriteButton"]'
+'[data-testid="headerNotificationButton"]'
+'button[aria-label*="user"]'
+```
+
+**Article List**:
+```typescript
+'table tbody tr'  // Container
+'h2'              // Title
+'a[href*="/p/"][href*="/edit"]'  // Draft links
+'a[href*="/@"]'   // Published links
+```
+
+**Article Editor**:
+```typescript
+'[data-testid="editorTitleParagraph"]'   // Title field
+'[data-testid="editorParagraphText"]'    // Content field
+```
+
+**Reading Lists**:
+```typescript
+'[data-testid="readingList"]'   // Primary
+'a[href*="/list/"]'             // Fallback
+```
+
+**Feed Articles**:
+```typescript
+'article'                        // Container
+'[data-testid="story-preview"]'  // Alternative container
+'h1', 'h2', 'h3'                // Title
+```
 
 ### Article Retrieval Issues (v1.2+)
 - **`get-my-articles` returns 0 articles**: Medium changed from card layout to table layout
@@ -396,7 +430,7 @@ When Medium updates their website, selectors break. Here's how to fix them:
 5. **Run the corresponding test** to verify the fix
 6. **Re-capture fixtures**: `npx ts-node scripts/utils/capture-fixtures.ts`
 7. **Run fixture-based tests**: `npm run test:unit -- tests/integration/`
-8. **Update documentation** (README.md, AGENTS.md) with new selectors
+8. **Update documentation** (README.md, CONTRIBUTING.md) with new selectors or workflows
 
 #### Debug Scripts by Functionality
 
@@ -555,7 +589,7 @@ medium-mcp-server/
 ├── tsconfig.json                     # TypeScript configuration
 ├── jest.config.js                    # Jest test configuration
 ├── playwright.config.ts              # Playwright E2E configuration
-├── AGENTS.md                         # AI assistant guidance (universal)
+├── AGENTS.md                         # AI agent rules of engagement
 ├── CLAUDE.md                         # Pointer to AGENTS.md
 ├── ARCHITECTURE.md                   # Technical deep-dive (detailed)
 ├── CONTRIBUTING.md                   # Contribution guidelines

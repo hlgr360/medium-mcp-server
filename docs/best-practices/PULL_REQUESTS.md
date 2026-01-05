@@ -532,7 +532,7 @@ Suggested update for README.md:
 
 Also check:
 - ARCHITECTURE.md session lifecycle section
-- AGENTS.md session management section
+- README.md session management section
 ```
 
 **Bad review comment**:
@@ -830,7 +830,7 @@ For each behavior change, search all documentation:
 
 ```bash
 # Example: Session behavior changed
-grep -r "session" README.md ARCHITECTURE.md AGENTS.md docs/
+grep -r "session" README.md ARCHITECTURE.md docs/
 ```
 
 #### 3. Verify Each Mention
@@ -845,7 +845,7 @@ For each search result:
 Make a checklist:
 - [ ] README.md line 270: "session saved during login" → "session saved after every operation"
 - [ ] ARCHITECTURE.md line 205: Add step "Auto-save after operation"
-- [ ] AGENTS.md line 110: Add "Auto-Update" step
+- [ ] CONTRIBUTING.md: Update any workflow steps that mention session persistence
 
 #### 5. Request Updates or Make Updates
 
